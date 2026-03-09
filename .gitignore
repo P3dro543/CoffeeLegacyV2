@@ -1,0 +1,17 @@
+# Node
+node_modules
+.env
+npm-debug.log
+
+# Flutter
+.build
+.dart_tool
+.packages
+pubspec.lock
+ios/Pods
+android/.gradle
+
+# General
+.DS_Store
+.idea
+.vscode
